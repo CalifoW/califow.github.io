@@ -328,6 +328,9 @@ a { color: inherit; }
 .terms div { background: var(--bg); padding: 18px 20px; }
 .terms dt { font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--dim); }
 .terms dd { margin: 6px 0 0; font-size: 15px; }
+.terms-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.terms-list b { color: var(--text); font-weight: 700; }
+.terms-list li { color: var(--muted); }
 
 /* ---------- CONTACT ---------- */
 .contact {
