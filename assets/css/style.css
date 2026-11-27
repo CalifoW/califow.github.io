@@ -150,6 +150,21 @@ a { color: inherit; }
   font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--text);
 }
 .reel-cap .mono-accent { margin-right: 10px; }
+.reel-sound {
+  position: absolute; top: 16px; right: 16px; z-index: 2;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 14px 9px 11px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line2); background: rgba(10, 10, 12, .68);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  color: var(--text); font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em;
+  transition: background .2s, border-color .2s;
+}
+.reel-sound:hover { border-color: var(--accent); }
+.reel-sound svg { width: 18px; height: 18px; }
+.reel-sound .reel-sound-on { display: none; }
+.reel-sound[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #120802; }
+.reel-sound[aria-pressed="true"] .reel-sound-on { display: block; }
+.reel-sound[aria-pressed="true"] .reel-sound-off { display: none; }
 
 /* ---------- TICKER ---------- */
 .ticker {

@@ -49,10 +49,15 @@
 
     <!-- Showreel: Bad Frequency only for now; rebuild with combat / UI footage once recorded -->
     <figure class="reel">
-      <video data-autoplay muted loop playsinline preload="metadata" poster="assets/img/showreel-bf.jpg" aria-label="Bad Frequency showreel: lobby menu, VHS tape room, party couch, station, motel, TV studio set, a chase with the Presenter, hiding in a cupboard, and a jumpscare">
+      <video class="reel-video" data-autoplay muted loop playsinline preload="metadata" poster="assets/img/showreel-bf.jpg" aria-label="Bad Frequency showreel with sound: the lobby and VHS tape menu, a party getting ready, exploring the station, motel and TV studio, a chase with the Presenter, hiding in a cupboard, then a jumpscare">
         <source src="assets/video/showreel-bf-480.mp4" type="video/mp4" media="(max-width: 680px)">
         <source src="assets/video/showreel-bf.mp4" type="video/mp4">
       </video>
+      <button class="reel-sound" type="button" aria-pressed="false">
+        <svg class="reel-sound-off" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m16 9 6 6m0-6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="reel-sound-on" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="reel-sound-label">Sound on</span>
+      </button>
       <figcaption class="reel-cap"><span class="mono-accent">Showreel</span> Bad Frequency · co-op analog horror</figcaption>
     </figure>
   </section>

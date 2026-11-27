@@ -21,6 +21,24 @@ if (reduceMotion) {
   clips.forEach(v => io.observe(v));
 }
 
+// Showreel sound: browsers only autoplay muted, so sound is opt-in and restarts the reel from the top
+const reel = document.querySelector('.reel-video');
+const soundBtn = document.querySelector('.reel-sound');
+if (reel && soundBtn) {
+  const label = soundBtn.querySelector('.reel-sound-label');
+  soundBtn.addEventListener('click', () => {
+    const turnOn = reel.muted;
+    reel.muted = !turnOn;
+    if (turnOn) {
+      reel.volume = 0.6;
+      reel.currentTime = 0;
+      reel.play().catch(() => {});
+    }
+    soundBtn.setAttribute('aria-pressed', String(turnOn));
+    label.textContent = turnOn ? 'Sound off' : 'Sound on';
+  });
+}
+
 // Copy the Discord handle
 document.querySelectorAll('[data-copy]').forEach(btn => {
   btn.addEventListener('click', async () => {
