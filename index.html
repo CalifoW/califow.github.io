@@ -45,6 +45,7 @@
         <a class="btn btn-ghost" href="#contact">Message me on Discord</a>
       </div>
     </div>
+    <a class="proof" href="#aegis"><span class="proof-num">11 sales</span> Creator of Aegis, a Roblox anti-exploit sold on BuiltByBit <span aria-hidden="true">→</span></a>
 
     <!-- TODO showreel: swap the img for
          <video data-autoplay muted loop playsinline preload="metadata" poster="assets/img/bf-cover.jpg" src="assets/video/showreel.mp4"></video> -->
@@ -58,10 +59,10 @@
   <div class="ticker" aria-label="Tools and skills">
     <div class="ticker-track">
       <ul>
-        <li>Luau</li><li>DataStores</li><li>OrderedDataStore leaderboards</li><li>TeleportService · reserved servers</li><li>Parties &amp; ready checks</li><li>MarketplaceService</li><li>BadgeService</li><li>Hitboxes &amp; hitstop</li><li>Camera cinematics</li><li>Procedural animation</li><li>Particles · Beams · Trails</li><li>Responsive UI · PC &amp; mobile</li><li>Audio API · AudioMixer</li><li>Blender meshes</li><li>Rojo</li><li>Open Cloud</li>
+        <li>Luau</li><li>DataStores</li><li>OrderedDataStore leaderboards</li><li>TeleportService · reserved servers</li><li>Parties &amp; ready checks</li><li>Server-authoritative anti-exploit</li><li>MessagingService</li><li>MarketplaceService</li><li>BadgeService</li><li>Hitboxes &amp; hitstop</li><li>Camera cinematics</li><li>Procedural animation</li><li>Particles · Beams · Trails</li><li>Responsive UI · PC &amp; mobile</li><li>Audio API · AudioMixer</li><li>Blender meshes</li><li>Rojo</li><li>Open Cloud</li>
       </ul>
       <ul aria-hidden="true">
-        <li>Luau</li><li>DataStores</li><li>OrderedDataStore leaderboards</li><li>TeleportService · reserved servers</li><li>Parties &amp; ready checks</li><li>MarketplaceService</li><li>BadgeService</li><li>Hitboxes &amp; hitstop</li><li>Camera cinematics</li><li>Procedural animation</li><li>Particles · Beams · Trails</li><li>Responsive UI · PC &amp; mobile</li><li>Audio API · AudioMixer</li><li>Blender meshes</li><li>Rojo</li><li>Open Cloud</li>
+        <li>Luau</li><li>DataStores</li><li>OrderedDataStore leaderboards</li><li>TeleportService · reserved servers</li><li>Parties &amp; ready checks</li><li>Server-authoritative anti-exploit</li><li>MessagingService</li><li>MarketplaceService</li><li>BadgeService</li><li>Hitboxes &amp; hitstop</li><li>Camera cinematics</li><li>Procedural animation</li><li>Particles · Beams · Trails</li><li>Responsive UI · PC &amp; mobile</li><li>Audio API · AudioMixer</li><li>Blender meshes</li><li>Rojo</li><li>Open Cloud</li>
       </ul>
     </div>
   </div>
@@ -70,7 +71,7 @@
   <section id="work" class="section wrap">
     <div class="section-head">
       <h2>Selected work</h2>
-      <span class="count">03 projects</span>
+      <span class="count">04 projects</span>
     </div>
 
     <!-- 01 BAD FREQUENCY -->
@@ -133,10 +134,58 @@
       </div>
     </article>
 
-    <!-- 02 COMBAT -->
-    <article class="project" id="combat" style="--pc:#ff8a1f">
+    <!-- 02 AEGIS -->
+    <article class="project" id="aegis" style="--pc:#3fcde8">
       <header class="project-head">
         <span class="project-num">02</span>
+        <div>
+          <h3 class="project-title">Aegis Anti-Exploit</h3>
+          <p class="project-meta">Commercial asset · Sold on BuiltByBit · 11 sales</p>
+        </div>
+      </header>
+
+      <div class="media-grid">
+        <figure class="media media-main">
+          <img src="assets/img/aegis-cover.jpg" width="1024" height="512" loading="lazy" style="object-position: left center" alt="Aegis Anti-Exploit store cover: 14 detections, honeypots, native alt-banning, raid guard, panic mode, full staff suite, next to a live feed of flagged players">
+        </figure>
+        <figure class="media media-contain">
+          <img src="assets/img/aegis-panel.jpg" width="1024" height="512" loading="lazy" alt="Aegis staff dashboard: flags, kicks and bans counters with kick, ban, freeze and goto actions per player">
+        </figure>
+        <figure class="media media-contain">
+          <img src="assets/img/aegis-detections.jpg" width="1024" height="512" loading="lazy" alt="The 14 Aegis detection modules: Teleport, Fly, Honeypot, Tampering, GodMode, Noclip, WalkSpeed, JumpExploit, Fling, RemoteSpam, ChatSpam, AltAccount, Animation, Integrity">
+        </figure>
+      </div>
+
+      <div class="project-info">
+        <div class="project-side">
+          <p class="pitch">A server-authoritative anti-exploit and staff suite that game owners buy and drop into their games. Every check runs on the server, so the client can't lie, switch a check off or fake its way past one. Sold as open, readable Luau.</p>
+          <dl class="facts">
+            <div><dt>Role</dt><dd>Solo: code, staff dashboard UI, store page and art</dd></div>
+            <div><dt>Status</dt><dd>On sale, 11 sales, v1.1</dd></div>
+          </dl>
+          <ul class="tags">
+            <li>Server-authoritative</li><li>BanAsync</li><li>MessagingService</li><li>DataStores</li><li>Discord webhooks</li><li>Staff UI</li>
+          </ul>
+          <a class="project-link" href="https://builtbybit.com/resources/aegis-anti-exploit-staff-suite.115777/" rel="noopener">View on BuiltByBit <span aria-hidden="true">↗</span></a>
+        </div>
+        <div>
+          <h4 class="built-title">What I built</h4>
+          <ul class="built">
+            <li><strong>14 detections.</strong> Speed, teleport, fly, noclip, fling, god mode, remote spam, backdoor tampering and more. Physics-aware, so legit knockback isn't flagged.</li>
+            <li><strong>Honeypots.</strong> Decoy remotes that only an exploiter would fire, with name-collision checks so they never catch a real player.</li>
+            <li><strong>Strike system.</strong> Severity and weight per detection, auto-kick and auto-ban thresholds, strike decay, and rollback to the last legal position.</li>
+            <li><strong>Bans that stick.</strong> Roblox's native ban API with alt-account detection, plus cross-server ban sync through MessagingService.</li>
+            <li><strong>Staff suite.</strong> 4 ranks, 15 chat commands, an 8-tab live dashboard, spectate, freeze, audit log, Discord alerts, raid guard and panic mode.</li>
+            <li><strong>Developer API.</strong> Safe teleports, bypasses and custom detections through the same pipeline, plus a test lab inside Studio.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 03 COMBAT -->
+    <article class="project" id="combat" style="--pc:#ff8a1f">
+      <header class="project-head">
+        <span class="project-num">03</span>
         <div>
           <h3 class="project-title">Anime Battlegrounds</h3>
           <p class="project-meta">PvP sword combat · In development · Combat &amp; VFX programmer</p>
@@ -189,13 +238,13 @@
       </div>
     </article>
 
-    <!-- 03 VOIX DE BAGUETTE -->
-    <article class="project" id="voix-de-baguette" style="--pc:#4d82ff">
+    <!-- 04 BAGUETTE VOICE -->
+    <article class="project" id="baguette-voice" style="--pc:#4d82ff">
       <header class="project-head">
-        <span class="project-num">03</span>
+        <span class="project-num">04</span>
         <div>
-          <h3 class="project-title">Voix de Baguette</h3>
-          <p class="project-meta">French social hangout · Live game · Systems &amp; UI</p>
+          <h3 class="project-title">Baguette Voice</h3>
+          <p class="project-meta">French social hangout · Live game · All systems &amp; UI</p>
         </div>
       </header>
 
@@ -222,14 +271,15 @@
 
       <div class="project-info">
         <div class="project-side">
-          <p class="pitch">A French voice-chat hangout. I worked on the economy, the interface around it, and timed live events that keep players coming back.</p>
+          <p class="pitch">A French voice-chat hangout. Every system and every interface in the game is mine: the economy, the shop, the HUD, and timed live events that keep players coming back.</p>
           <dl class="facts">
-            <div><dt>Role</dt><dd>Economy systems, UI, live events</dd></div>
+            <div><dt>Role</dt><dd>All systems and UI</dd></div>
             <div><dt>Status</dt><dd>Live on Roblox</dd></div>
           </dl>
           <ul class="tags">
             <li>Economy</li><li>Live events</li><li>Responsive UI</li><li>MarketplaceService</li><li>VFX</li>
           </ul>
+          <a class="project-link" href="https://www.roblox.com/games/111773713943702" rel="noopener">Play on Roblox <span aria-hidden="true">↗</span></a>
         </div>
         <div>
           <h4 class="built-title">What I built</h4>
@@ -261,7 +311,7 @@
           <li>Lobbies, parties, matchmaking, teleports</li>
           <li>Shops: developer products and game passes</li>
           <li>Rounds, chapters, quests, badges, rewards</li>
-          <li>Admin and debug panels</li>
+          <li>Anti-exploit, admin and staff tools</li>
         </ul>
       </article>
       <article class="service">
@@ -318,13 +368,14 @@
     <p class="status"><span class="pulse" aria-hidden="true"></span>Open for commissions</p>
     <h2 class="display contact-title">Got a game <br>to build?</h2>
     <p class="lead">DM me on Discord with what you need, your deadline and your budget.</p>
-    <!-- TODO: real Discord handle -->
-    <button class="discord" type="button" data-copy="califo">
+    <button class="discord" type="button" data-copy=".califo" aria-label="Copy my Discord username: .califo">
       <svg class="discord-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.6 19.6 0 0 0 15.4 3l-.6 1.3a18.2 18.2 0 0 0-5.6 0L8.6 3a19.5 19.5 0 0 0-4.9 1.5C.6 9.1-.3 13.7.1 18.2a19.8 19.8 0 0 0 6 3l1.3-2a12.7 12.7 0 0 1-2-1l.5-.4a14 14 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.7 19.7 0 0 0 6-3c.5-5.2-.9-9.8-3.6-13.8ZM8.3 15.4c-1.2 0-2.2-1.1-2.2-2.4s1-2.5 2.2-2.5 2.2 1.1 2.2 2.5-1 2.4-2.2 2.4Zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.5 2.2-2.5 2.2 1.1 2.2 2.5-1 2.4-2.2 2.4Z"/></svg>
-      <span class="discord-handle">califo</span>
+      <span class="discord-handle">.califo</span>
       <span class="discord-copy" data-copy-label>Copy</span>
     </button>
     <ul class="links">
+      <!-- TODO: swap for the BuiltByBit profile URL once known -->
+      <li><a href="https://builtbybit.com/resources/aegis-anti-exploit-staff-suite.115777/" rel="noopener">BuiltByBit</a></li>
       <li><a href="https://github.com/CalifoW" rel="noopener">GitHub</a></li>
       <!-- TODO: Roblox profile link -->
     </ul>

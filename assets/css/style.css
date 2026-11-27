@@ -122,6 +122,19 @@ a { color: inherit; }
 }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; }
 
+.proof {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 32px;
+  padding: 8px 16px 8px 8px; border-radius: 999px;
+  border: 1px solid var(--line2); background: var(--bg2);
+  font-size: 15px; color: var(--muted); text-decoration: none;
+  transition: border-color .2s, color .2s;
+}
+.proof:hover { border-color: #3fcde8; color: var(--text); }
+.proof-num {
+  padding: 4px 10px; border-radius: 999px; background: rgba(63, 205, 232, .14); color: #3fcde8;
+  font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em;
+}
+
 .reel {
   position: relative; margin: 64px 0 0;
   aspect-ratio: 16 / 9; overflow: hidden; border-radius: 18px;
@@ -189,6 +202,17 @@ a { color: inherit; }
 }
 .media-main { grid-row: span 2; aspect-ratio: auto; }
 .media img, .media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.media-contain { background: #0b0d12; }
+.media-contain img { object-fit: contain; }
+
+.project-link {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 28px;
+  padding: 12px 20px; border-radius: 999px; border: 1px solid var(--pc);
+  color: var(--text); text-decoration: none;
+  font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: .05em;
+  transition: background .2s, color .2s;
+}
+.project-link:hover { background: var(--pc); color: var(--bg); }
 
 /* empty media slot (to be replaced by a clip or screenshot) */
 .slot {
