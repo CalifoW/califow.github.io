@@ -322,7 +322,7 @@ a { color: inherit; }
 .steps p { margin: 0; font-size: 15px; color: var(--muted); }
 
 .terms {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 56px 0 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin: 56px 0 0;
   background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
 }
 .terms div { background: var(--bg); padding: 18px 20px; }
