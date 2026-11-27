@@ -39,6 +39,35 @@ if (reel && soundBtn) {
   });
 }
 
+// Project clips: a fullscreen button on each, and clicking the clip does the same.
+// The clip restarts with controls so it can be scrubbed; controls go away on exit.
+const enterFullscreen = (video) => {
+  if (video.requestFullscreen) return video.requestFullscreen().catch(() => {});
+  if (video.webkitRequestFullscreen) return video.webkitRequestFullscreen();
+  if (video.webkitEnterFullscreen) return video.webkitEnterFullscreen(); // iPhone Safari
+};
+const leaveControls = (video) => { if (!reduceMotion) video.controls = false; };
+document.querySelectorAll('.media video').forEach(video => {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'media-full';
+  btn.setAttribute('aria-label', 'Watch this clip fullscreen');
+  btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  video.closest('.media').append(btn);
+  const open = () => {
+    video.controls = true;
+    video.currentTime = 0;
+    video.play().catch(() => {});
+    enterFullscreen(video);
+  };
+  btn.addEventListener('click', open);
+  video.addEventListener('click', () => { if (!document.fullscreenElement) open(); });
+  video.addEventListener('webkitendfullscreen', () => leaveControls(video));
+});
+document.addEventListener('fullscreenchange', () => {
+  if (!document.fullscreenElement) document.querySelectorAll('.media video').forEach(leaveControls);
+});
+
 // Copy the Discord handle
 document.querySelectorAll('[data-copy]').forEach(btn => {
   btn.addEventListener('click', async () => {
