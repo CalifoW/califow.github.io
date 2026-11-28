@@ -313,6 +313,21 @@ a { color: inherit; }
 .service ul { margin: 0; padding: 0; list-style: none; }
 .service li { padding: 11px 0; border-top: 1px solid var(--line); font-size: 15px; }
 
+.code-cta {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 20px;
+  margin-top: 16px; padding: 20px 24px; border-radius: 18px;
+  border: 1px dashed var(--line2); text-decoration: none;
+  transition: border-color .2s, background .2s;
+}
+.code-cta:hover { border-color: var(--accent); border-style: solid; background: var(--bg2); }
+.code-cta-kicker { font-family: var(--mono); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+.code-cta-text { color: var(--muted); font-size: 15px; }
+.code-cta-arrow { font-size: 20px; color: var(--text); }
+@media (max-width: 680px) {
+  .code-cta { grid-template-columns: 1fr auto; }
+  .code-cta-text { grid-column: 1 / -1; grid-row: 2; }
+}
+
 /* ---------- PROCESS ---------- */
 .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; margin: 0; padding: 0; list-style: none; }
 .steps li { padding-top: 20px; border-top: 2px solid var(--line2); }
